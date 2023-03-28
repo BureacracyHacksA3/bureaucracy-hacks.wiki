@@ -2,6 +2,6 @@
 
 
 
-Use case diagram is : 
+Use case diagram is : <br>
 ![Use case diagram for the project](https://github.com/BureacracyHacksA3/bureaucracy-hacks/blob/main/diagrams/UseCase%20-%20Bureaucracy.svg)
 
